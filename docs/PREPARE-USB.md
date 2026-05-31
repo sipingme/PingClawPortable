@@ -18,11 +18,11 @@
 
 4. **Make launcher executable** (if needed)
    ```bash
-   chmod +x "/Volumes/PingClaw/PingClawPortable/启动 PingClaw.command"
+   chmod +x "/Volumes/PingClaw/PingClawPortable/Start PingClaw.command"
    ```
 
 5. **First run on target Mac**
-   - Double-click `启动 PingClaw.command`
+   - Double-click `Start PingClaw.command`
    - If blocked: System Settings → Privacy & Security → Open Anyway  
      or right-click → Open
 
@@ -33,15 +33,15 @@
 ## Windows (when portable build available)
 
 1. Copy `PingClawPortable` folder to USB.
-2. Place `PingClaw.exe` or portable exe next to `启动 PingClaw.bat`.
-3. Double-click `启动 PingClaw.bat`.
+2. Place `PingClaw.exe` or portable exe next to `Start PingClaw.bat`.
+3. Double-click `Start PingClaw.bat`.
 
 ## What to copy vs omit
 
 | Copy to USB | Skip |
 |-------------|------|
 | `PingClaw.app` / exe | `docs/` (optional) |
-| `启动 PingClaw.command` / `.bat` | `.git/` |
+| `Start PingClaw.command` / `.bat` | `.git/` |
 | `README.txt` | `data/` (empty; created on first run) |
 | `.pingclaw-portable` | |
 | `VERSION` | |

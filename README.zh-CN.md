@@ -5,9 +5,9 @@
 ## 快速开始（macOS）
 
 1. 从 [GitHub Releases](https://github.com/sipingme/pingClaw/releases) 下载对应芯片的 Mac 版 PingClaw。
-2. 将 `PingClaw.app` 复制到本目录（与 `启动 PingClaw.command` 同级）。
+2. 将 `PingClaw.app` 复制到本目录（与 `Start PingClaw.command` 同级）。
 3. 将整个 `PingClawPortable` 文件夹复制到 U 盘（建议 **exFAT** 格式）。
-4. 在 U 盘上双击 **`启动 PingClaw.command`** 启动。
+4. 在 U 盘上双击 **`Start PingClaw.command`** 启动。
 5. 若提示无法验证开发者（alpha 未签名）：**右键 → 打开**。
 
 ## U 盘目录结构
@@ -15,8 +15,8 @@
 ```text
 PingClawPortable/
 ├── PingClaw.app                 ← 从 Release 复制（不入库）
-├── 启动 PingClaw.command         ← macOS 启动脚本
-├── 启动 PingClaw.bat             ← Windows 启动脚本（预留）
+├── Start PingClaw.command      ← macOS 启动脚本
+├── Start PingClaw.bat          ← Windows 启动脚本（预留）
 ├── README.txt                    ← 给最终用户的说明
 ├── .pingclaw-portable            ← 便携模式标记文件
 ├── VERSION

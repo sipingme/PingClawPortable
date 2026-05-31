@@ -15,7 +15,7 @@ cd /path/to/PingClawPortable
 # cp -R ../PingClaw/release/mac-arm64/PingClaw.app .
 
 # 2. Run launcher
-./启动\ PingClaw.command
+./Start\ PingClaw.command
 ```
 
 Verify `data/pingclaw` and `data/openclaw` are created **here**, not under `$HOME`.
@@ -46,4 +46,4 @@ Implementation work belongs in **PingClaw** (`PortableRuntime`, tests, CI). This
 When adding a launcher env var, document it in:
 
 - `docs/ARCHITECTURE.md`
-- Comments at top of `启动 PingClaw.command` / `启动 PingClaw.bat`
+- Comments at top of `Start PingClaw.command` / `Start PingClaw.bat`

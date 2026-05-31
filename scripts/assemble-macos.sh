@@ -43,7 +43,7 @@ else
   exit 1
 fi
 
-chmod +x "$OUT/启动 PingClaw.command"
+chmod +x "$OUT/Start PingClaw.command"
 
 echo "Assembled: $OUT"
 echo "Copy to USB: cp -R \"$OUT\" /Volumes/YourUSB/"

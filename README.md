@@ -4,26 +4,26 @@ Portable layout for running PingClaw from a USB drive. Copy the contents of this
 
 ## Quick start (macOS)
 
-1. Download **PingClaw** for your Mac from [GitHub Releases](https://github.com/sipingme/pingClaw/releases).
-2. Copy `PingClaw.app` into this folder (next to `启动 PingClaw.command`).
+1. Download **PingClaw** for your Mac from [GitHub Releases](https://github.com/sipingme/PingClaw/releases).
+2. Copy `PingClaw.app` into this folder (next to `Start PingClaw.command`).
 3. Copy the whole `PingClawPortable` folder to your USB drive (exFAT recommended).
-4. Double-click **`启动 PingClaw.command`** on the USB drive.
+4. Double-click **`Start PingClaw.command`** on the USB drive.
 5. If macOS blocks the app (unsigned alpha build): right-click → **Open**.
 
 ## Folder layout on USB
 
 ```text
 PingClawPortable/
-├── PingClaw.app                 ← from release (not in git)
-├── 启动 PingClaw.command         ← macOS launcher
-├── 启动 PingClaw.bat             ← Windows launcher (future)
-├── README.txt                    ← end-user notes (copied to USB)
-├── .pingclaw-portable            ← portable mode marker
+├── PingClaw.app              ← from release (not in git)
+├── Start PingClaw.command    ← macOS launcher
+├── Start PingClaw.bat        ← Windows launcher (future)
+├── README.txt                ← end-user notes (copied to USB)
+├── .pingclaw-portable        ← portable mode marker
 ├── VERSION
-├── data/                         ← all mutable data (created on first run)
-│   ├── pingclaw/                 ← app settings, logs, device identity
-│   └── openclaw/                 ← agents, skills, sessions, workspaces
-└── docs/                         ← developer documentation (optional on USB)
+├── data/                     ← all mutable data (created on first run)
+│   ├── pingclaw/             ← app settings, logs, device identity
+│   └── openclaw/             ← agents, skills, sessions, workspaces
+└── docs/                     ← developer documentation (optional on USB)
 ```
 
 ## Status
@@ -45,5 +45,6 @@ Until portable mode ships in PingClaw, launchers set `PINGCLAW_PORTABLE` and red
 
 ## Related
 
-- Main app: [sipingme/PingClaw](https://github.com/sipingme/pingClaw)
+- Main app: [sipingme/PingClaw](https://github.com/sipingme/PingClaw)
 - Website: https://claw.siping.me/
+- Chinese readme: [README.zh-CN.md](README.zh-CN.md)
