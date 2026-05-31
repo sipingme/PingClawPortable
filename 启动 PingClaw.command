@@ -26,7 +26,7 @@ export PINGCLAW_PORTABLE_ROOT="$ROOT"
 export CLAWX_USER_DATA_DIR="$PINGCLAW_DATA"
 export OPENCLAW_STATE_DIR="$OPENCLAW_DATA"
 export OPENCLAW_CONFIG_PATH="$OPENCLAW_DATA/openclaw.json"
-# Interim: redirect HOME so legacy paths resolve under data/ until pingClaw PortableRuntime ships
+# Interim: redirect HOME so legacy paths resolve under data/ until PingClaw PortableRuntime ships
 export HOME="$HOME_DIR"
 
 exec "$APP" --user-data-dir="$PINGCLAW_DATA" "$@"

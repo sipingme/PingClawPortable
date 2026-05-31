@@ -45,5 +45,5 @@ Until portable mode ships in PingClaw, launchers set `PINGCLAW_PORTABLE` and red
 
 ## Related
 
-- Main app: [sipingme/pingClaw](https://github.com/sipingme/pingClaw)
+- Main app: [sipingme/PingClaw](https://github.com/sipingme/pingClaw)
 - Website: https://claw.siping.me/

@@ -45,5 +45,5 @@ PingClawPortable/
 
 ## 相关链接
 
-- 主项目：[sipingme/pingClaw](https://github.com/sipingme/pingClaw)
+- 主项目：[sipingme/PingClaw](https://github.com/sipingme/pingClaw)
 - 官网：https://claw.siping.me/

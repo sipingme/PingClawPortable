@@ -11,7 +11,7 @@ Run PingClaw entirely from a USB drive. All mutable state stays under `PingClawP
 | `data/pingclaw/` | Electron `userData`, `~/.pingclaw` | Settings store, logs, device identity, updater cache |
 | `data/openclaw/` | `~/.openclaw` | `openclaw.json`, agents, skills, workspaces, sessions, extensions, media |
 
-## Detection (planned in pingClaw)
+## Detection (planned in PingClaw)
 
 Portable mode activates when any of:
 
@@ -29,12 +29,12 @@ process.env.OPENCLAW_CONFIG_PATH = '<root>/data/openclaw/openclaw.json'
 
 Gateway child process must inherit the same env — no fallback to `HOME/.openclaw`.
 
-## This repo vs pingClaw
+## This repo vs PingClaw
 
 | Repo | Role |
 |------|------|
 | **PingClawPortable** (this) | USB folder template, launchers, user docs |
-| **pingClaw** | App binary, `PortableRuntime`, portable CI target |
+| **PingClaw** | App binary, `PortableRuntime`, portable CI target |
 
 ## Phases
 
@@ -42,7 +42,7 @@ Gateway child process must inherit the same env — no fallback to `HOME/.opencl
 
 - Directory layout, launchers, markers, documentation
 
-### Phase 1 — Path layer in pingClaw
+### Phase 1 — Path layer in PingClaw
 
 - `electron/utils/portable-runtime.ts`
 - Replace all `homedir()/.openclaw` with centralized getters
@@ -72,7 +72,7 @@ Current launchers set:
 - `OPENCLAW_STATE_DIR=<root>/data/openclaw`
 - `OPENCLAW_CONFIG_PATH=<root>/data/openclaw/openclaw.json`
 
-macOS also sets `HOME=<root>/data/home` as a safety net until pingClaw fully respects env vars.
+macOS also sets `HOME=<root>/data/home` as a safety net until PingClaw fully respects env vars.
 
 ## Risks
 
