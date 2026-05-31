@@ -1,0 +1,21 @@
+# Application binaries (copy from PingClaw release)
+PingClaw.app/
+PingClaw.exe
+PingClawPortable.exe
+*.dmg
+*.zip
+
+# Runtime data — lives on USB, never commit
+data/pingclaw/**
+data/openclaw/**
+!data/pingclaw/.gitkeep
+!data/openclaw/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+.tmp/

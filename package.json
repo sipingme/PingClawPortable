@@ -1,0 +1,14 @@
+{
+  "name": "pingclaw-portable",
+  "version": "0.1.0-dev",
+  "private": true,
+  "description": "USB portable layout and launchers for PingClaw",
+  "scripts": {
+    "assemble:mac": "bash scripts/assemble-macos.sh"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sipingme/PingClawPortable.git"
+  },
+  "license": "MIT"
+}
