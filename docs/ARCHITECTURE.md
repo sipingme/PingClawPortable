@@ -58,9 +58,10 @@ Gateway child process must inherit the same env — no fallback to `HOME/.opencl
 - `PingClawPortable-*-mac-{arch}.zip`
 - `PingClawPortable-*-win-x64.exe` (portable target)
 
-### Phase 4 — Optional import wizard
+### Phase 4 — Optional import wizard ✅
 
 - One-time migration from host `~/.openclaw` → USB `data/openclaw`
+- Offered on first portable setup when host data exists; also available in Settings
 
 ## Interim launcher behavior
 
